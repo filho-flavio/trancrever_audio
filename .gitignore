@@ -1,0 +1,5 @@
+audio.mp4
+transcricao.txt
+.venv/
+__pycache__/
+*.pyc
